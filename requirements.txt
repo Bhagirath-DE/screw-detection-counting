@@ -1,0 +1,5 @@
+ultralytics==8.4.220     # YOLO training/inference + SAM 2.1 fallback (installs PyTorch)
+opencv-python==5.1.0.95  # image reading, drawing boxes
+pandas==3.1.1            # counts table and CSV export
+streamlit==1.67.0        # web demo
+ipykernel==7.4.0         # run notebooks/data_exploration.ipynb in Jupyter / VS Code

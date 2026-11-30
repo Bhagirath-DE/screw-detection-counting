@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="30" y="30" width="300" height="96" rx="12" fill="#a5d8ff" stroke="none"/>
+<path d="M 317.8 30.2 L 325.4 31.5 L 328.4 36.3 L 329.0 42.0 L 330.4 114.9 L 327.1 119.4 L 322.7 125.4 L 318.6 124.5 L 43.5 127.5 L 36.5 124.8 L 30.5 118.4 L 30.1 112.6 L 29.0 41.2 L 30.1 35.9 L 35.8 32.7 L 42.1 30.4 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 318.0 30.5 L 323.9 30.9 L 330.0 37.6 L 331.1 42.7 L 329.4 113.1 L 327.7 118.6 L 324.9 124.1 L 319.1 125.6 L 43.5 127.1 L 34.4 123.5 L 32.9 119.9 L 31.5 113.7 L 28.6 42.4 L 32.5 35.3 L 34.7 31.1 L 43.5 30.8 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180.0" y="57.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">1. Image uploaded in app.py</text>
+<text x="180.0" y="78.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">or read from a folder</text>
+<text x="180.0" y="98.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">by predict.py</text>
+<rect x="380" y="30" width="300" height="96" rx="12" fill="#ffec99" stroke="none"/>
+<path d="M 666.8 29.2 L 672.7 30.2 L 679.3 35.0 L 680.2 41.8 L 679.0 114.7 L 677.2 120.5 L 672.8 124.1 L 667.1 125.3 L 393.5 127.0 L 385.4 125.6 L 380.7 119.7 L 381.1 114.5 L 378.7 43.6 L 380.7 35.2 L 386.9 31.1 L 391.3 28.6 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 666.7 30.3 L 673.2 31.9 L 678.0 35.9 L 681.5 41.9 L 680.2 115.2 L 677.4 118.9 L 675.3 125.4 L 667.2 125.0 L 392.8 127.4 L 385.0 125.8 L 382.8 120.3 L 379.7 112.7 L 378.5 43.5 L 380.8 36.7 L 385.2 32.6 L 392.3 29.3 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530.0" y="57.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">2. Resize a copy so the long</text>
+<text x="530.0" y="78.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">side is 1024 px</text>
+<text x="530.0" y="98.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">(SAM's working size)</text>
+<rect x="730" y="30" width="300" height="96" rx="12" fill="#d0bfff" stroke="none"/>
+<path d="M 1017.0 30.7 L 1022.6 30.7 L 1028.6 37.1 L 1030.4 41.3 L 1031.3 113.1 L 1026.8 119.3 L 1023.8 123.0 L 1017.0 125.6 L 742.2 124.8 L 735.6 125.6 L 733.1 120.5 L 730.6 114.3 L 728.8 40.5 L 730.1 37.3 L 736.6 33.1 L 740.5 30.4 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1017.9 30.7 L 1023.4 33.2 L 1027.0 36.1 L 1030.8 43.3 L 1030.8 114.7 L 1029.3 121.3 L 1023.5 125.0 L 1019.3 127.2 L 741.7 126.9 L 737.2 124.6 L 732.0 119.6 L 730.3 114.3 L 728.7 42.4 L 733.2 37.2 L 736.7 31.3 L 742.8 30.3 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880.0" y="57.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">3. SAM 2.1 outlines every</text>
+<text x="880.0" y="78.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">object (32 x 32 grid of</text>
+<text x="880.0" y="98.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">point prompts)</text>
+<rect x="730" y="200" width="300" height="96" rx="12" fill="#ffec99" stroke="none"/>
+<path d="M 1017.8 201.1 L 1022.7 202.4 L 1026.9 206.3 L 1029.9 211.1 L 1030.6 284.0 L 1028.8 291.3 L 1023.2 292.8 L 1017.4 296.6 L 741.0 294.9 L 737.3 294.9 L 731.4 291.3 L 729.4 284.5 L 729.0 211.8 L 732.6 207.3 L 737.2 201.2 L 742.3 199.4 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1016.8 200.0 L 1025.1 202.7 L 1029.1 207.4 L 1029.3 210.9 L 1029.8 283.3 L 1027.5 289.7 L 1024.4 294.4 L 1017.4 297.1 L 743.5 295.8 L 734.6 292.9 L 732.8 288.5 L 730.7 284.2 L 729.4 212.9 L 730.1 204.8 L 735.9 200.1 L 743.1 199.2 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880.0" y="227.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">4. Clean up the outlines:</text>
+<text x="880.0" y="248.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">drop noise, background and</text>
+<text x="880.0" y="268.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">masks covering two screws</text>
+<rect x="380" y="200" width="300" height="96" rx="12" fill="#ffec99" stroke="none"/>
+<path d="M 666.9 198.6 L 674.4 201.4 L 678.8 206.5 L 681.0 213.5 L 680.6 283.0 L 678.3 289.0 L 672.4 294.3 L 668.7 295.0 L 391.3 295.5 L 386.6 294.5 L 382.0 290.8 L 379.7 284.9 L 381.3 210.7 L 383.0 206.7 L 384.8 201.5 L 392.4 201.3 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 667.6 200.2 L 675.2 202.6 L 679.8 205.9 L 680.5 211.1 L 680.7 285.0 L 678.8 290.7 L 673.1 295.7 L 669.5 297.5 L 392.1 296.9 L 385.4 295.7 L 382.7 289.5 L 378.7 283.8 L 380.2 212.9 L 381.6 204.5 L 387.0 200.2 L 393.0 199.0 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530.0" y="227.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">5. Join pieces: hex head +</text>
+<text x="530.0" y="248.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">shank, broken shank parts</text>
+<text x="530.0" y="268.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">-&gt; one outline per screw</text>
+<rect x="30" y="200" width="300" height="96" rx="12" fill="#ffec99" stroke="none"/>
+<path d="M 317.5 200.9 L 322.8 200.5 L 328.4 206.7 L 331.1 212.6 L 331.4 284.0 L 329.8 288.7 L 323.1 294.5 L 317.3 296.7 L 42.4 296.1 L 37.1 294.6 L 31.0 289.6 L 31.1 285.3 L 29.1 213.1 L 33.1 206.1 L 36.2 200.7 L 42.1 200.0 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 318.3 198.5 L 325.5 201.7 L 328.1 207.0 L 330.2 212.0 L 330.6 282.6 L 328.5 289.7 L 325.5 295.7 L 317.3 295.9 L 40.8 295.8 L 37.0 295.7 L 31.5 289.4 L 29.0 284.4 L 31.4 210.8 L 32.5 204.5 L 35.0 200.7 L 42.6 199.4 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180.0" y="227.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">6. Measure each screw:</text>
+<text x="180.0" y="248.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">length / head size and</text>
+<text x="180.0" y="268.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">brightness vs other screws</text>
+<rect x="30" y="370" width="300" height="96" rx="12" fill="#ffd8a8" stroke="none"/>
+<path d="M 317.5 370.4 L 322.7 372.3 L 327.2 376.0 L 329.2 381.0 L 330.1 453.8 L 328.0 459.7 L 324.1 463.3 L 317.1 466.4 L 42.4 466.1 L 37.1 464.7 L 32.7 459.1 L 30.8 455.0 L 31.3 381.4 L 31.0 377.4 L 35.1 373.2 L 43.2 368.8 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 317.2 370.7 L 323.2 370.3 L 329.5 375.7 L 330.9 380.8 L 329.7 454.6 L 326.8 459.0 L 324.6 465.7 L 319.5 464.8 L 42.0 466.8 L 36.0 465.0 L 30.6 458.6 L 28.7 452.5 L 30.2 382.0 L 31.8 374.9 L 35.0 370.7 L 43.1 371.6 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180.0" y="397.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">7. Classify:</text>
+<text x="180.0" y="418.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">dark -&gt; Type C</text>
+<text x="180.0" y="438.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">long -&gt; Type A, short -&gt; Type B</text>
+<rect x="380" y="370" width="300" height="96" rx="12" fill="#ffec99" stroke="none"/>
+<path d="M 669.4 368.7 L 672.6 373.1 L 678.3 376.8 L 679.4 381.9 L 680.0 453.8 L 678.7 458.4 L 674.6 465.5 L 667.0 465.9 L 392.8 465.7 L 385.0 463.3 L 381.6 458.4 L 381.3 455.0 L 380.7 383.2 L 382.0 375.7 L 386.3 371.6 L 393.5 371.0 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 667.2 371.3 L 674.8 372.5 L 679.4 375.7 L 681.3 383.2 L 680.6 454.9 L 679.2 459.7 L 674.7 463.0 L 667.5 465.9 L 390.4 465.5 L 386.4 464.8 L 380.8 461.4 L 380.5 453.5 L 380.5 382.2 L 381.7 375.6 L 387.6 372.1 L 392.6 370.8 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530.0" y="407.6" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">8. Count Type A, B, C</text>
+<text x="530.0" y="428.4" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">and the total</text>
+<rect x="730" y="370" width="300" height="96" rx="12" fill="#b2f2bb" stroke="none"/>
+<path d="M 1019.5 368.5 L 1024.4 372.4 L 1027.6 375.7 L 1028.6 381.0 L 1029.6 452.7 L 1027.6 461.3 L 1024.2 464.4 L 1019.5 466.2 L 743.6 466.4 L 737.0 463.0 L 731.9 460.8 L 728.5 455.4 L 728.9 381.9 L 730.5 376.0 L 736.4 370.2 L 743.4 369.7 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1018.1 370.3 L 1023.6 370.9 L 1028.9 376.2 L 1029.3 382.7 L 1029.3 452.4 L 1027.6 458.5 L 1022.9 465.2 L 1017.6 467.3 L 742.8 464.6 L 737.6 465.8 L 730.2 461.3 L 729.8 453.9 L 731.5 381.2 L 731.7 377.4 L 736.7 371.5 L 743.5 371.0 Z" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880.0" y="397.2" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">9. Draw boxes, show counts,</text>
+<text x="880.0" y="418.0" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">save annotated image</text>
+<text x="880.0" y="438.8" font-family="Virgil, 'Chalkboard SE', 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="middle">and predictions.csv</text>
+<path d="M 330 78.0 Q 355.8 74.9 380 78.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 367.2 83.6 L 380 78.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 369.0 69.3 L 380 78.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 680 78.0 Q 706.0 77.6 730 78.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 717.9 85.0 L 730 78.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 718.1 70.6 L 730 78.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 880.0 126 Q 877.6 159.4 880.0 200" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 872.1 188.4 L 880.0 200" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 886.5 187.6 L 880.0 200" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 730 248.0 Q 705.2 245.0 680 248.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 691.1 239.4 L 680 248.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 692.8 253.7 L 680 248.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 380 248.0 Q 354.5 249.3 330 248.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 342.4 241.4 L 330 248.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 341.6 255.9 L 330 248.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 180.0 296 Q 179.6 331.1 180.0 370" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 172.7 358.1 L 180.0 370" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 187.1 357.9 L 180.0 370" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 330 418.0 Q 355.7 417.4 380 418.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 367.8 424.9 L 380 418.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 368.2 410.5 L 380 418.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 680 418.0 Q 707.2 418.2 730 418.0" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 718.1 425.3 L 730 418.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 717.9 410.9 L 730 418.0" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

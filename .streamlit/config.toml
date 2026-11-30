@@ -1,0 +1,15 @@
+[server]
+headless = true
+# Don't watch the project folder: .venv holds thousands of files and slowed inference down a lot.
+fileWatcherType = "none"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"

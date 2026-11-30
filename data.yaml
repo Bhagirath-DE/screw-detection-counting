@@ -1,0 +1,8 @@
+# Ultralytics YOLO dataset definition. Paths are relative to this file's folder.
+train: dataset/train/images
+val: dataset/val/images
+
+names:
+  0: Type A   # long silver self-drilling screw (hex head, sealing washer)
+  1: Type B   # short silver self-drilling screw (hex head, sealing washer)
+  2: Type C   # black drywall screw (bugle head, no washer)
